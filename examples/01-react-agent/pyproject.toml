@@ -1,0 +1,12 @@
+[project]
+name = "react-agent-example"
+version = "0.1.0"
+description = "从零手写 ReAct Agent"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[tool.uv]
+dev-dependencies = []

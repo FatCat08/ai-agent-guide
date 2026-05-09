@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(mkdir -p docs/.vitepress)",
+      "Bash(mkdir -p docs/getting-started)",
+      "Bash(mkdir -p docs/fundamentals)",
+      "Bash(mkdir -p docs/patterns)",
+      "Bash(mkdir -p docs/frameworks)",
+      "Bash(npx vitepress:*)"
+    ]
+  }
+}

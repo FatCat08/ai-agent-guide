@@ -1,0 +1,15 @@
+{
+  "name": "agent-guide",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "AI Agent 开发指南 — 系统学习 Agent 设计模式",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}
