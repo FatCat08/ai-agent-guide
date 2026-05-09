@@ -4,6 +4,7 @@ export default defineConfig({
   title: 'AI Agent 开发指南',
   description: '系统学习 Agent 设计模式 — 从零实现到框架实践',
   lang: 'zh-CN',
+  base: '/ai-agent-guide/',
 
   markdown: {
     mermaid: true,
